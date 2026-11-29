@@ -1,4 +1,4 @@
 ## Today's Joke
-What's a programmer's favorite type of music? Algo-rhythm.
+Why don't programmers like nature? It has too many bugs.
 
-*Updated November 28, 2026 (UTC)*
+*Updated November 29, 2026 (UTC)*
