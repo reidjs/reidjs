@@ -1,4 +1,4 @@
 ## Today's Joke
-Why don't programmers like nature? It has too many bugs.
+Why do Java developers wear glasses? Because they don't C#.
 
-*Updated November 29, 2026 (UTC)*
+*Updated November 30, 2026 (UTC)*
