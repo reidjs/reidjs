@@ -1,4 +1,4 @@
 ## Today's Joke
-Why do Java developers wear glasses? Because they don't C#.
+What's a computer's favorite snack? Microchips.
 
-*Updated December 01, 2026 (UTC)*
+*Updated December 02, 2026 (UTC)*
