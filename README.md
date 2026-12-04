@@ -1,4 +1,4 @@
 ## Today's Joke
-What's a computer's favorite snack? Microchips.
+Why did the database administrator break up with the SQL server? She found it too controlling.
 
-*Updated December 02, 2026 (UTC)*
+*Updated December 04, 2026 (UTC)*
