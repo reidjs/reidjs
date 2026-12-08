@@ -1,4 +1,4 @@
 ## Today's Joke
-Why was the computer cold? It left its Windows open.
+Why do programmers prefer dark mode? Because light attracts bugs.
 
-*Updated December 07, 2026 (UTC)*
+*Updated December 08, 2026 (UTC)*
