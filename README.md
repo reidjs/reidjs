@@ -1,4 +1,4 @@
 ## Today's Joke
-Why was the JavaScript developer sad? Because he didn't know how to 'null' his feelings.
+Why was the programmer poor? Because he didn't get arrays.
 
-*Updated December 12, 2026 (UTC)*
+*Updated December 13, 2026 (UTC)*
