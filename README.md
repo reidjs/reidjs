@@ -1,4 +1,4 @@
 ## Today's Joke
-Why was the programmer poor? Because he didn't get arrays.
+How do you comfort a JavaScript bug? You console it.
 
-*Updated December 13, 2026 (UTC)*
+*Updated December 14, 2026 (UTC)*
