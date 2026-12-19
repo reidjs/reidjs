@@ -1,4 +1,4 @@
 ## Today's Joke
-Why do programmers prefer dark mode? Because light attracts bugs.
+How do you comfort a JavaScript bug? You console it.
 
-*Updated December 18, 2026 (UTC)*
+*Updated December 19, 2026 (UTC)*
