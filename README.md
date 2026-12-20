@@ -1,4 +1,4 @@
 ## Today's Joke
-How do you comfort a JavaScript bug? You console it.
+Why was the JavaScript developer sad? Because he didn't know how to 'null' his feelings.
 
-*Updated December 19, 2026 (UTC)*
+*Updated December 20, 2026 (UTC)*
