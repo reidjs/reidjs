@@ -1,4 +1,4 @@
 ## Today's Joke
-Why was the JavaScript developer sad? Because he didn't know how to 'null' his feelings.
+What's a computer's favorite snack? Microchips.
 
-*Updated December 20, 2026 (UTC)*
+*Updated December 21, 2026 (UTC)*
