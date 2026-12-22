@@ -1,4 +1,4 @@
 ## Today's Joke
-What's a computer's favorite snack? Microchips.
+Why don't programmers like nature? It has too many bugs.
 
-*Updated December 21, 2026 (UTC)*
+*Updated December 22, 2026 (UTC)*
