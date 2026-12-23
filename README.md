@@ -1,4 +1,4 @@
 ## Today's Joke
-Why don't programmers like nature? It has too many bugs.
+Why was the programmer poor? Because he didn't get arrays.
 
-*Updated December 22, 2026 (UTC)*
+*Updated December 23, 2026 (UTC)*
