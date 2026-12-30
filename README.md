@@ -1,4 +1,4 @@
 ## Today's Joke
-Why don't programmers like nature? It has too many bugs.
+Why was the computer cold? It left its Windows open.
 
-*Updated December 29, 2026 (UTC)*
+*Updated December 30, 2026 (UTC)*
