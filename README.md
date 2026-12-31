@@ -1,4 +1,4 @@
 ## Today's Joke
-Why was the computer cold? It left its Windows open.
+Why did the database administrator break up with the SQL server? She found it too controlling.
 
-*Updated December 30, 2026 (UTC)*
+*Updated December 31, 2026 (UTC)*
