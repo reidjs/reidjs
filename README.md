@@ -1,4 +1,4 @@
 ## Today's Joke
-Why do Java developers wear glasses? Because they don't C#.
+How do you know if a computer is hungry? It takes a lot of bytes.
 
-*Updated January 01, 2027 (UTC)*
+*Updated January 02, 2027 (UTC)*
